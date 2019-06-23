@@ -18,3 +18,6 @@
 
 ##  In step 5 we are calculating mean of regular database and database with randomness taking 1000 samples:
 ![](https://github.com/praveenpoluri/CS5590-0004/blob/master/icp4/icp4source/mean2.PNG)
+
+##  varying amount of noise:
+![](https://github.com/praveenpoluri/CS5590-0004/blob/master/icp5-Global%20Dp/icp5source/variablemean.PNG)
