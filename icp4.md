@@ -21,3 +21,5 @@
 
 ##  varying amount of noise:
 ![](https://github.com/praveenpoluri/CS5590-0004/blob/master/icp5-Global%20Dp/icp5source/variablemean.PNG)
+
+video link:https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=95b6bb86-7907-46eb-a761-aa760001ab55
