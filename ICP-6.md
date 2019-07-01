@@ -28,7 +28,7 @@
 
 
 ## Federated learning on toy dataset and using send() and get():
-https://github.com/praveenpoluri/CS5590-0004/blob/master/source/icp6/11-toydata.PNG
+![](https://github.com/praveenpoluri/CS5590-0004/blob/master/source/icp6/11-toydata.PNG)
 
 ![](https://github.com/praveenpoluri/CS5590-0004/blob/master/source/icp6/12-toydata.PNG)
 
