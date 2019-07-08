@@ -24,3 +24,5 @@
 ![](https://github.com/praveenpoluri/CS5590-0004/blob/master/source/icp7/7thirdworker.PNG)
 ## Predicting loss using third worker aggregation:
 ![](https://github.com/praveenpoluri/CS5590-0004/blob/master/source/icp7/predloss2.PNG)
+
+# Video Link:https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=42b877b7-602f-4882-91fc-aa84001e0924
