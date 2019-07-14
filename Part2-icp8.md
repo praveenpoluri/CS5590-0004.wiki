@@ -6,7 +6,7 @@
 
 #### In step1 we are creating worker nodes and third party secure worker.
 
-![]
+![] https://github.com/praveenpoluri/CS5590-0004/blob/master/source/icp8%20source/1_Creating_Worker.PNG
 
 #### Sending toy dataset to worker nodes:
 ![](.)
